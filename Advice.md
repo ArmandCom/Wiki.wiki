@@ -8,7 +8,9 @@
 <ul>
 <li><a href="https://developers.google.com/tech-writing/">Google Technical Writing Course</a></li>
 <li><a href="https://medium.com/@deviparikh/how-we-write-rebuttals-dc84742fece1">How to Write Rebuttals</a></li>
-<ul>
+</ul>
 
 ### Other
+<ul>
 <li><a href="https://www.youtube.com/channel/UCZHmQk67mSJgfCCTn7xBfew">Awesome Paper Explanations by Yannic Kilcher</a></li>
+</ul>
